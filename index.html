@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8">
+<title>INERCIAL ingeniería civil</title>
+<meta name="claude:search" content="Sitio web de INERCIAL, programas de ingeniería civil. Muestra un puente en corte con un camión que se mueve y las fuerzas de la armadura, el catálogo de programas, el detalle del programa de cálculo estructural, una calculadora de vigas y un formulario de contacto. Fondo blanco cálido y negro.">
+<meta name="description" content="Programas de ingeniería civil hechos en México. INERCIAL: análisis y diseño estructural con NTC 2017, memoria de cálculo y planos.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://inercialingenieria.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="INERCIAL, programas de ingeniería civil">
+<meta property="og:description" content="Cálculo estructural hecho en México: modelo 3D, revisión con NTC 2017, memoria y planos. Prueba de 3 días para Windows.">
+<meta property="og:url" content="https://inercialingenieria.github.io/">
+<meta property="og:image" content="https://inercialingenieria.github.io/img/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono-negro.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head><body>
+
+<header>
+  <a href="#inicio" aria-label="INERCIAL, inicio"><img src="img/solo-nombre-negro.svg" alt="INERCIAL" width="139" height="30"></a>
+  <nav><a href="#programas">Programas</a><a href="#descargar">Descargar</a><a href="#viga">Calculadora</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
+  <details id="menu"><summary>Menú</summary><div><a href="#programas">Programas</a><a href="#inercial">INERCIAL</a><a href="#descargar">Descargar</a><a href="#viga">Calculadora</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></div></details>
+</header>
+
+<main id="inicio">
+<section class="portada">
+  <div class="intro">
+    <h1>Programas de ingeniería civil hechos en México</h1>
+    <div>
+      <p>Herramientas para calcular, revisar y entregar. El primer programa es INERCIAL, de cálculo estructural. Las demás áreas de la obra siguen en estudio.</p>
+      <p class="botones"><a class="b" href="#inercial">Conocer INERCIAL</a><a class="b claro" href="#descargar">Descargar</a></p>
+    </div>
+  </div>
+  <svg id="corte" role="img" aria-label="Corte de un puente de armadura sobre un río, con pilas, pilotes y estratos de suelo"></svg>
+</section>
+
+<section class="negro mando">
+  <label for="camion">Mueve el camión</label>
+  <input id="camion" type="range" min="0" max="1000" value="80">
+  <p id="lectura" aria-live="off"></p>
+</section>
+
+<section class="negro" id="programas">
+  <h2>Programas</h2>
+  <div id="lista"></div>
+  <h3 id="areas">Áreas en estudio</h3>
+  <p class="nota">Todavía no hay programa ni fecha para estas áreas. Si una te hace falta en tu trabajo, dilo y pesa en cuál se hace primero.</p>
+  <ul id="enestudio"></ul>
+</section>
+
+<section class="papel" id="inercial">
+  <div class="dos">
+    <h2>INERCIAL, del modelo a la memoria de cálculo</h2>
+    <p>Un solo archivo lleva la geometría, las cargas, el análisis, la revisión de cada elemento y los documentos que entregas. Si cambias una sección, cambia todo lo demás.</p>
+  </div>
+  <figure class="ancha"><picture><source media="(max-width:640px)" srcset="img/pantalla-movil.jpg" width="640" height="546"><img src="img/pantalla.jpg" alt="Pantalla de INERCIAL con un edificio de concreto de cuatro niveles en revisión" loading="lazy" width="2000" height="1125"></picture>
+    <figcaption>Edificio de concreto de 4 niveles. En esta corrida, 32 de 116 barras no pasan y el programa las señala.</figcaption></figure>
+  <div class="trio" tabindex="0" role="group" aria-label="Análisis, revisión y entregables">
+    <figure><img src="img/analisis.jpg" alt="Diagramas de momento en un edificio" loading="lazy" width="1200" height="750"><figcaption><b>Analiza</b>Estático 3D, modal espectral, P-Δ y contravientos solo a tensión. Sismo y viento con el Manual de CFE.</figcaption></figure>
+    <figure><img src="img/nave-diseno.jpg" alt="Nave de acero con los largueros en rojo y su relación demanda entre capacidad" loading="lazy" width="1600" height="1001"><figcaption><b>Revisa</b>Demanda entre capacidad por elemento. Lo rojo pasa de 1.0, con la causa y un perfil sugerido.</figcaption></figure>
+    <figure><img src="img/plano.jpg" alt="Detalle constructivo de una trabe y una zapata" loading="lazy" width="560" height="463"><figcaption><b>Entrega</b>Memoria paso a paso, planos en DXF y PDF, detalles de armado y cuantificación.</figcaption></figure>
+  </div>
+  <div class="dos fichas">
+    <div>
+      <h3>Qué puedes calcular</h3>
+      <ul class="lisa">
+        <li>Edificios, casas, marcos y naves industriales</li>
+        <li>Armaduras, puentes, torres y mallas espaciales</li>
+        <li>Domos, bóvedas, arcos, tanques y silos</li>
+        <li>Losas, muros y escaleras</li>
+        <li>21 elementos de concreto armado, con despiece y detalle</li>
+        <li>Zapatas, conexiones, placas base y anclas</li>
+      </ul>
+    </div>
+    <dl>
+      <div><dt>Versión</dt><dd>1.21.1, diciembre de 2026</dd></div>
+      <div><dt>Sistema</dt><dd>Computadora con Windows o Linux. No se instala en celular</dd></div>
+      <div><dt>Secciones</dt><dd>941 en catálogo, con IMCA y AISC</dd></div>
+      <div><dt>Intercambio</dt><dd>Lee DXF, DWG y SAP2000. Exporta a SAP2000 y ETABS</dd></div>
+      <div><dt>Norma</dt><dd>NTC 2017. La Ciudad de México tiene NTC más recientes: revisa cuál rige tu proyecto</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="negro" id="descargar">
+  <div class="baja">
+    <img src="img/icono-claro.svg" alt="Icono de INERCIAL" width="200" height="200">
+    <div>
+      <h2>Descargar INERCIAL</h2>
+      <p>Prueba completa durante 3 días, sin registro. Si ya tienes tu clave, usa este mismo instalador.</p>
+      <div class="botones" id="bajar"></div>
+      <p class="nota" id="nbajar"></p>
+    </div>
+    <ol>
+      <li><b>Descarga en tu computadora</b>Windows 10 u 11 de 64 bits. En celular no se instala.</li>
+      <li><b>Abre el instalador</b>Windows puede avisar que no reconoce la aplicación, porque es nueva y aún no tiene firma digital. Para seguir, elige «Más información» y «Ejecutar de todas formas».</li>
+      <li><b>Empieza con un ejemplo</b>La pantalla de inicio trae plantillas y proyectos completos para probar.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="gris" id="viga">
+  <div class="dos">
+    <h2>Calculadora de viga</h2>
+    <p>Para una revisión rápida, sin instalar nada. Carga uniforme, sección rectangular de concreto y comportamiento elástico.</p>
+  </div>
+  <div class="calc">
+    <form id="fviga">
+      <div class="c-apoyo"><label for="apoyo">Apoyos</label><select id="apoyo"><option value="simple">Simplemente apoyada</option><option value="empotrada">Empotrada en ambos extremos</option><option value="mixta">Empotrada y apoyada</option><option value="voladizo">Voladizo</option></select></div>
+      <div class="c-claro"><label for="claro">Claro (m)</label><input id="claro" type="number" inputmode="decimal" min="0.5" max="30" step="0.1" value="6"></div>
+      <div class="c-carga"><label for="carga" id="lcarga">Carga total (kN/m)</label><input id="carga" type="number" inputmode="decimal" min="0.01" max="1000" step="any" value="25"></div>
+      <div class="c-base"><label for="base">Base (cm)</label><input id="base" type="number" inputmode="decimal" min="10" max="200" step="1" value="25"></div>
+      <div class="c-peralte"><label for="peralte">Peralte total (cm)</label><input id="peralte" type="number" inputmode="decimal" min="10" max="300" step="1" value="50"></div>
+      <div class="c-fc"><label for="fc">f'c (kg/cm²)</label><input id="fc" type="number" inputmode="decimal" min="200" max="400" step="10" value="250"></div>
+      <div class="c-uni"><label for="uni">Unidades</label><select id="uni"><option value="kn">kN, m</option><option value="t">t, m</option></select></div>
+    </form>
+    <div class="res">
+      <svg id="dviga" role="img" aria-label="Viga con sus diagramas de cortante y momento"></svg>
+      <div id="rviga" class="nums" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="nota">E = 14 000 √f'c en kg/cm², concreto clase 1 con agregado calizo. La flecha es inmediata y con sección bruta, sin agrietamiento ni carga sostenida. Incluye el peso propio en la carga. Es una guía y no sustituye la revisión del proyecto.</p>
+</section>
+
+<section class="papel" id="preguntas">
+  <h2>Preguntas</h2>
+  <div class="faq">
+    <div><h3>¿Necesito internet para calcular?</h3><p>No. Todo el cálculo ocurre en tu equipo y ahí se quedan tus proyectos.</p></div>
+    <div><h3>¿Qué incluye la prueba?</h3><p>El programa completo durante 3 días. Después se activa con una clave ligada a tu equipo.</p></div>
+    <div><h3>¿Cuánto cuesta?</h3><p>El precio se publicará en esta página cuando abra la venta.</p></div>
+    <div><h3>¿Quién responde por el diseño?</h3><p>El ingeniero que lo firma. La memoria muestra fórmula, sustitución y resultado para que puedas comprobar cada paso.</p></div>
+  </div>
+</section>
+
+<section class="negro" id="contacto">
+  <div class="dos">
+    <div><h2>Cuéntanos qué calculas</h2><p>Pregunta por la licencia de INERCIAL, manda una duda o propón el siguiente programa.</p><p id="directo"></p></div>
+    <form id="fcontacto">
+      <label for="interes">Me interesa</label><select id="interes"></select>
+      <label for="nombre">Nombre</label><input id="nombre" autocomplete="name">
+      <label for="mensaje">Tu proyecto o tu idea</label><textarea id="mensaje" rows="4"></textarea>
+      <div class="botones" id="envios"></div>
+      <p id="aviso" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<a id="barra" class="b" href="#descargar" hidden>Descargar INERCIAL</a>
+
+<footer>
+  <div class="logo"><img src="img/solo-nombre-negro.svg" alt="INERCIAL" width="185" height="40"></div>
+  <div><small>Contenido</small>Programas de ingeniería civil</div>
+  <div><small>Lugar</small>México</div>
+  <div><small>Fecha</small>Diciembre de 2026</div>
+  <div><small>Escala</small>Sin escala</div>
+</footer>
+<script src="datos.js"></script>
+<script src="sitio.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
