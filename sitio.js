@@ -14,6 +14,19 @@ $("enestudio").innerHTML = AREAS.map(a => `<li id="${esc(a.id)}"><b>${esc(a.nomb
 $("bajar").innerHTML = DESCARGAS.map(d => d.liga ? `<a class="b" href="${esc(d.liga)}">Descargar para ${esc(d.sistema)}</a>` : `<button class="b" type="button" disabled>Descargar para ${esc(d.sistema)}</button>`).join("");
 $("nbajar").innerHTML = (DESCARGAS.some(d => d.liga) ? "" : "<b>La descarga se activa muy pronto.</b><br>") + DESCARGAS.map(d => `${esc(d.archivo)}, ${esc(d.peso)}<details><summary>Comprobar el archivo (SHA-256)</summary>${esc(d.sha256)}</details>`).join("");
 
+// En celular no se puede instalar: en lugar del archivo se ofrece mandar el enlace a la computadora.
+if (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+  const url = (document.querySelector("link[rel=canonical]") || location).href.split("#")[0] + "#descargar";
+  $("bajar").innerHTML = '<button class="b" type="button" id="mandar">Enviar el enlace a mi computadora</button>';
+  $("nbajar").innerHTML = '<span role="status" id="mandado">INERCIAL se instala en Windows. Mándate este enlace y ábrelo en tu computadora.</span>';
+  $("mandar").onclick = async () => {
+    try {
+      if (navigator.share) await navigator.share({ title: "Descargar INERCIAL", url });
+      else { await navigator.clipboard.writeText(url); $("mandado").textContent = "Enlace copiado. Pégalo en un correo o mensaje para ti y ábrelo en tu computadora."; }
+    } catch (e) { if (e.name !== "AbortError") $("mandado").textContent = "Abre esta dirección en tu computadora: " + url; }
+  };
+}
+
 /* ---------- Corte del puente ----------
    Armadura Warren simplemente apoyada en cada claro: claro 30 m, 6 tableros, peralte 5 m.
    Camión de 20 t con 40 % en el eje delantero y 60 % en el trasero. Fuerzas por el método de secciones. */
