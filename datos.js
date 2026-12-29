@@ -6,8 +6,8 @@ const CONTACTO = { whatsapp: "", correo: "" };
 
 // 2. Descargas. Pega en "liga" la dirección directa del archivo. Sin liga, el botón sale apagado.
 const DESCARGAS = [
-  { sistema: "Windows", archivo: "INERCIAL-Instalador-1.21.1.exe", peso: "98 MB", liga: "https://github.com/IvanLujan2318/inercial-descargas/releases/download/v1.21.1/INERCIAL-Instalador-1.21.1.exe",
-    sha256: "deb6014fd48ba16af78c6e79f39e898a6ccd6b3d22f99163dc6f8ad30f429cee" }
+  { sistema: "Windows", archivo: "INERCIAL-Instalador-1.26.0.exe", peso: "107 MB", liga: "https://github.com/IvanLujan2318/inercial-descargas/releases/download/v1.26.0/INERCIAL-Instalador-1.26.0.exe",
+    sha256: "eac68bf0a8a762ef957ce976d96a97113809e909493025a6c7508f3ae244f60b" }
 ];
 
 // 3. Programas. Para agregar uno nuevo, copia el bloque { ... } completo y cambia los datos.
@@ -16,7 +16,7 @@ const PROGRAMAS = [
     nombre: "INERCIAL",
     area: "Cálculo estructural",
     texto: "Modela en 3D, analiza y revisa acero, concreto y madera. Entrega la memoria de cálculo, los planos y la cuantificación del mismo modelo.",
-    datos: ["Versión 1.21.1", "Windows y Linux", "NTC 2017", "3 días de prueba"],
+    datos: ["Versión 1.26.0", "Windows y Linux", "NTC 2017", "3 días de prueba"],
     imagen: "img/modelo.jpg",
     alt: "Nave industrial de acero modelada en INERCIAL",
     liga: "#inercial"
