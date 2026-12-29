@@ -2,7 +2,7 @@
 
 // 1. Contacto. En cuanto se llenen, el formulario abre WhatsApp o el correo.
 //    whatsapp: solo números con lada de país, por ejemplo "5215500000000".
-const CONTACTO = { whatsapp: "", correo: "" };
+const CONTACTO = { whatsapp: "526442599800", correo: "ing.ivanlujanc@gmail.com" };
 
 // 2. Descargas. Pega en "liga" la dirección directa del archivo. Sin liga, el botón sale apagado.
 const DESCARGAS = [
