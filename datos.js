@@ -16,7 +16,7 @@ const PROGRAMAS = [
     nombre: "INERCIAL",
     area: "Cálculo estructural",
     texto: "Modela en 3D, analiza y revisa acero, concreto y madera. Entrega la memoria de cálculo, los planos y la cuantificación del mismo modelo.",
-    datos: ["Versión 1.26.0", "Windows y Linux", "NTC 2017", "3 días de prueba"],
+    datos: ["Versión 1.26.0", "Windows", "NTC 2017", "3 días de prueba"],
     imagen: "img/modelo.jpg",
     alt: "Nave industrial de acero modelada en INERCIAL",
     liga: "#inercial"
